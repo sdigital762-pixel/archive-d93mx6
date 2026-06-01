@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sdigital762-pixel.github.io/archive-d93mx6/sitemap.xml
